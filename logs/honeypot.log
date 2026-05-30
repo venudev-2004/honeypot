@@ -1,0 +1,18 @@
+{"timestamp":"2026-05-30T07:00:50","service":"SSH","src_ip":"127.0.0.1","src_port":51548,"event":"CONNECT","payload":"new connection"}
+{"timestamp":"2026-05-30T07:01:11","service":"SSH","src_ip":"127.0.0.1","src_port":51548,"event":"CLIENT_VER","payload":"hi im venura "}
+{"timestamp":"2026-05-30T07:01:13","service":"SSH","src_ip":"127.0.0.1","src_port":51548,"event":"DISCONNECT","payload":"session ended"}
+{"timestamp":"2026-05-30T07:01:33","service":"FTP","src_ip":"127.0.0.1","src_port":59146,"event":"CONNECT","payload":"new connection"}
+{"timestamp":"2026-05-30T07:01:45","service":"FTP","src_ip":"127.0.0.1","src_port":59146,"event":"USERNAME","payload":"admin"}
+{"timestamp":"2026-05-30T07:01:58","service":"FTP","src_ip":"127.0.0.1","src_port":59146,"event":"CREDENTIAL","payload":"admin:admin123"}
+{"timestamp":"2026-05-30T07:02:29","service":"FTP","src_ip":"127.0.0.1","src_port":59146,"event":"DISCONNECT","payload":"session ended"}
+{"timestamp":"2026-05-30T07:02:49","service":"FTP","src_ip":"127.0.0.1","src_port":56694,"event":"CONNECT","payload":"new connection"}
+{"timestamp":"2026-05-30T07:02:53","service":"FTP","src_ip":"127.0.0.1","src_port":56694,"event":"USERNAME","payload":"admin"}
+{"timestamp":"2026-05-30T07:02:57","service":"FTP","src_ip":"127.0.0.1","src_port":56694,"event":"CREDENTIAL","payload":"admin:admin123"}
+{"timestamp":"2026-05-30T07:03:21","service":"FTP","src_ip":"127.0.0.1","src_port":56694,"event":"DISCONNECT","payload":"session ended"}
+{"timestamp":"2026-05-30T07:22:01","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"CONNECT","payload":"new connection"}
+{"timestamp":"2026-05-30T07:22:33","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"USERNAME","payload":"admin"}
+{"timestamp":"2026-05-30T07:22:40","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"COMMAND","payload":"admin123"}
+{"timestamp":"2026-05-30T07:22:47","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"COMMAND","payload":""}
+{"timestamp":"2026-05-30T07:23:07","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"USERNAME","payload":"admin"}
+{"timestamp":"2026-05-30T07:23:17","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"CREDENTIAL","payload":"admin:admin123"}
+{"timestamp":"2026-05-30T07:23:28","service":"FTP","src_ip":"127.0.0.1","src_port":49832,"event":"DISCONNECT","payload":"session ended"}
