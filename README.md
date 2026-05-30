@@ -82,5 +82,5 @@ you own or have explicit written permission to test.
 
 ## Author
 
-Your Name — Undergraduate, Cybersecurity
+Venura Kithpura— Undergraduate, Cybersecurity
 SLIIT Faculty of Computing
